@@ -10,7 +10,7 @@ package br.com.gabriel.ecommerce.servico;
  */
 
 import java.util.ArrayList;
-import br.com.gabriel.ecommerce.dominio.Produto;
+import br.com.gabriel.ecommerce.model.Produto;
 
 public class BuscaProduto {
 

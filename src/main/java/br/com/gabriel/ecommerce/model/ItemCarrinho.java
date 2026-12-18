@@ -2,7 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package br.com.gabriel.ecommerce.dominio;
+package br.com.gabriel.ecommerce.model;
 
 
 /**
@@ -11,7 +11,7 @@ package br.com.gabriel.ecommerce.dominio;
  */
 
 import java.io.Serializable;
-import br.com.gabriel.ecommerce.dominio.Produto;
+import br.com.gabriel.ecommerce.model.Produto;
 
 public class ItemCarrinho implements Serializable {
 

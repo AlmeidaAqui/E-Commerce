@@ -2,10 +2,10 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package br.com.gabriel.ecommerce.dominio;
-import br.com.gabriel.ecommerce.dominio.Produto;
-import br.com.gabriel.ecommerce.excecoes.EstoqueInsuficienteException;
-import br.com.gabriel.ecommerce.excecoes.ItemNaoEncontradoException;
+package br.com.gabriel.ecommerce.model;
+import br.com.gabriel.ecommerce.model.Produto;
+import br.com.gabriel.ecommerce.excessoes.EstoqueInsuficienteException;
+import br.com.gabriel.ecommerce.excessoes.ItemNaoEncontradoException;
 import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.Iterator;

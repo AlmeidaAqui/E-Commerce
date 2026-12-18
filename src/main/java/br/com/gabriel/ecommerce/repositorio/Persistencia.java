@@ -9,8 +9,8 @@ package br.com.gabriel.ecommerce.repositorio;
  * @author gabriel-almeida
  */
 
-import br.com.gabriel.ecommerce.dominio.Carrinho;
-import br.com.gabriel.ecommerce.dominio.Pedido;
+import br.com.gabriel.ecommerce.model.Carrinho;
+import br.com.gabriel.ecommerce.model.Pedido;
 import java.io.*; 
 import java.util.ArrayList;
 

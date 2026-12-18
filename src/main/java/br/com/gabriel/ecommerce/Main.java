@@ -4,14 +4,16 @@
 
 package br.com.gabriel.ecommerce;
 
+import br.com.gabriel.ecommerce.excessoes.CarrinhoVazioException;
+import br.com.gabriel.ecommerce.excessoes.EstoqueInsuficienteException;
+import br.com.gabriel.ecommerce.excessoes.ItemNaoEncontradoException;
 import br.com.gabriel.ecommerce.repositorio.Persistencia;
 import br.com.gabriel.ecommerce.repositorio.CarregaDado;
 import br.com.gabriel.ecommerce.servico.BuscaProduto;
-import br.com.gabriel.ecommerce.menu.Entrada;
-import br.com.gabriel.ecommerce.dominio.Pedido;
-import br.com.gabriel.ecommerce.dominio.Produto;
-import br.com.gabriel.ecommerce.dominio.Carrinho;
-import br.com.gabriel.ecommerce.excecoes.*;
+import br.com.gabriel.ecommerce.view.Entrada;
+import br.com.gabriel.ecommerce.model.Pedido;
+import br.com.gabriel.ecommerce.model.Produto;
+import br.com.gabriel.ecommerce.model.Carrinho;
 import java.util.ArrayList;
 
 public class Main {

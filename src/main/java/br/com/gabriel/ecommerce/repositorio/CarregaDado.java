@@ -9,10 +9,10 @@ package br.com.gabriel.ecommerce.repositorio;
  * @author gabriel-almeida
  */
 
-import br.com.gabriel.ecommerce.dominio.Produto;
-import br.com.gabriel.ecommerce.dominio.ProdutoLivro;
-import br.com.gabriel.ecommerce.dominio.ProdutoEletronico;
-import br.com.gabriel.ecommerce.dominio.ProdutoDigital;
+import br.com.gabriel.ecommerce.model.Produto;
+import br.com.gabriel.ecommerce.model.ProdutoLivro;
+import br.com.gabriel.ecommerce.model.ProdutoEletronico;
+import br.com.gabriel.ecommerce.model.ProdutoDigital;
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStream;
