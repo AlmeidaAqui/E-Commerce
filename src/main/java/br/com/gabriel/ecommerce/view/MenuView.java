@@ -9,8 +9,6 @@ package br.com.gabriel.ecommerce.view;
  * @author gabriel-almeida
  */
 
-import br.com.gabriel.ecommerce.menu.Entrada;
-
 public class MenuView {
 
     public void exibirMenu() {
